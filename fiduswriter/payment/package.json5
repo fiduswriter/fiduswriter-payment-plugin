@@ -1,5 +1,5 @@
 {
     dependencies: {
-        "@fiduswriter/frontend": "^0.1.76"
+        "@fiduswriter/frontend": "^0.1.77"
     }
 }
