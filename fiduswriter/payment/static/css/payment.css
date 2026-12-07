@@ -42,6 +42,7 @@ body.payment {
     margin: 25px auto;
     padding: 27px;
     vertical-align: top;
+    border-radius: 16px;
 }
 
 .pricing-guide .price-box h2 {
