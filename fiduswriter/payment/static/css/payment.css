@@ -15,7 +15,7 @@ body.payment {
     line-height: 1.4;
     letter-spacing: normal;
     text-align: center;
-    color: #000000;
+    color: var(--fw-text-primary);
     margin-bottom: 24px;
 }
 
@@ -28,21 +28,31 @@ body.payment {
     line-height: 1.64;
     letter-spacing: normal;
     text-align: center;
-    color: #2c2723;
+    color: var(--fw-text-secondary);
 }
 
 .pricing-guide .price-boxes {
-    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: var(--fw-space-4);
 }
 
 .pricing-guide .price-box {
+    position: relative;
     width: 287px;
-    display: inline-block;
-    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fw-surface);
     margin: 25px auto;
     padding: 27px;
     vertical-align: top;
     border-radius: 16px;
+}
+
+.pricing-guide .price-box.upgrade {
+    background-color: var(--fw-surface-2);
 }
 
 .pricing-guide .price-box h2 {
@@ -54,7 +64,7 @@ body.payment {
     line-height: 1;
     letter-spacing: -.4px;
     text-align: center;
-    color: #000000;
+    color: var(--fw-text-primary);
 }
 
 .pricing-guide .price-box h3 {
@@ -66,10 +76,30 @@ body.payment {
     line-height: 1.75;
     letter-spacing: .2px;
     text-align: center;
-    color: #000000;
+    text-transform: uppercase;
+    color: var(--fw-text-secondary);
+}
+
+.pricing-guide .price-box .price-description {
+    margin: var(--fw-space-2) 0;
+}
+
+.pricing-guide .price-badge {
+    position: absolute;
+    inset-block-start: -18px;
+    inset-inline-end: -12px;
+    padding: var(--fw-space-1) var(--fw-space-3);
+    border-radius: var(--fw-radius-circle);
+    background-color: var(--fw-brand);
+    color: var(--fw-text-on-brand);
+    font-size: var(--fw-font-size-xs);
+    font-weight: var(--fw-font-weight-semibold);
+    text-align: center;
+    text-transform: uppercase;
 }
 
 .pricing-guide .price-box ul {
+    flex: 1 1 auto;
     font-family: Lato, sans-serif;
     font-size: 13px;
     font-weight: normal;
@@ -78,7 +108,7 @@ body.payment {
     line-height: 2.31;
     letter-spacing: normal;
     text-align: left;
-    color: #2c2723;
+    color: var(--fw-text-secondary);
 }
 
 .pricing-guide .price-offer {
@@ -86,15 +116,15 @@ body.payment {
 }
 
 .pricing-guide .price-box button {
-    color: #ffffff;
+    color: var(--fw-text-on-brand);
     height: 44px;
     border-radius: 22px;
-    width: 115px;
+    min-width: 115px;
     outline: none;
     text-transform: uppercase;
     font-size: 13px;
-    border: solid .5px #1d1d1d;
-    background-color: rgb(0 0 0 / 50%);
+    border: solid .5px var(--fw-text-primary);
+    background-color: var(--fw-surface-3);
     margin: 3px;
 }
 
@@ -103,13 +133,14 @@ body.payment {
 }
 
 .pricing-guide:not(.info-only) .price-box.upgrade button {
-    background-color: #83b3a7;
+    background-color: var(--fw-brand);
+    color: var(--fw-text-on-brand);
     cursor: pointer;
     border: 0;
 }
 
 .pricing-guide:not(.info-only) .price-box.upgrade button.current {
-    background-color: #d3421c;
+    background-color: var(--fw-accent);
     border: 0;
 }
 
@@ -118,11 +149,16 @@ body.payment {
 }
 
 .pricing-guide .price-box .fa-li {
-    color: rgb(0 0 0 / 50%);
+    color: var(--fw-text-tertiary);
 }
 
 .pricing-guide .price-box.upgrade .fa-li {
-    color: #83b3a7;
+    color: var(--fw-brand);
+}
+
+.pricing-guide .price-cta {
+    margin: var(--fw-space-5) 0;
+    text-align: center;
 }
 
 div.star {

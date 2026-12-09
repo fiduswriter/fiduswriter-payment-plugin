@@ -10,6 +10,7 @@ import {
     setDocTitle,
     whenReady
 } from "fwtoolkit"
+import {getPricingConfig} from "./pricing_config"
 import {advertisementTemplate} from "./templates"
 
 export class PaymentPage {
@@ -21,6 +22,7 @@ export class PaymentPage {
     init() {
         return this.app
             .getSubscription()
+            .catch(() => undefined)
             .then(() => {
                 ensureCSS([staticUrl("css/payment.css")])
                 return whenReady()
@@ -35,10 +37,13 @@ export class PaymentPage {
     render() {
         const dom = document.createElement("body")
         dom.classList.add("payment")
+        const pricingConfig = getPricingConfig(this.app.settings)
         dom.innerHTML = baseBodyTemplate({
-            contents: advertisementTemplate(
-                Object.assign({}, this.app.paddleInfo, this.app.subscription)
-            ),
+            contents: advertisementTemplate({
+                config: pricingConfig,
+                paddleInfo: this.app.paddleInfo,
+                ...(this.app.subscription || {})
+            }),
             user: this.user,
             app: this.app
         })
@@ -50,25 +55,18 @@ export class PaymentPage {
     }
 
     bind() {
-        const subscriptionMonthlyButton = document.querySelector(
-            ".subscription.monthly"
+        const buttons = document.querySelectorAll<HTMLElement>(
+            ".subscription.monthly, .subscription.sixmonths, .subscription.annual"
         )
-        const subscriptionSixMonthsButton = document.querySelector(
-            ".subscription.sixmonths"
-        )
-        const subscriptionAnnualButton = document.querySelector(
-            ".subscription.annual"
-        )
-
-        subscriptionMonthlyButton.addEventListener("click", () =>
-            this.handleClick("monthly")
-        )
-        subscriptionSixMonthsButton.addEventListener("click", () =>
-            this.handleClick("sixmonths")
-        )
-        subscriptionAnnualButton.addEventListener("click", () =>
-            this.handleClick("annual")
-        )
+        buttons.forEach(button => {
+            const planId = button.className
+                .split(" ")
+                .find(name => name !== "subscription" && name !== "current")
+            if (!planId) {
+                return
+            }
+            button.addEventListener("click", () => this.handleClick(planId))
+        })
     }
 
     updateSubscriptionInfo() {
@@ -82,6 +80,11 @@ export class PaymentPage {
     }
 
     handleClick(duration) {
+        const paddlePlan = this.app.paddleInfo?.[duration]
+        if (!paddlePlan) {
+            // Paddle is not configured (or the plan is unknown).
+            return
+        }
         if (
             this.app.subscription.subscribed &&
             !this.app.subscription.subscription_end
@@ -143,7 +146,7 @@ export class PaymentPage {
                             classes: "fw-dark",
                             click: () =>
                                 post("/api/payment/update_subscription/", {
-                                    plan_id: this.app.paddleInfo[duration].id
+                                    plan_id: paddlePlan.id
                                 }).then(() => this.updateSubscriptionInfo())
                         },
                         {
@@ -156,7 +159,7 @@ export class PaymentPage {
             }
         } else {
             window.Paddle.Checkout.open({
-                product: this.app.paddleInfo[duration].id,
+                product: paddlePlan.id,
                 email: this.user.emails.find(email => email.primary).address,
                 allowQuantity: false,
                 passthrough: String(this.user.id),

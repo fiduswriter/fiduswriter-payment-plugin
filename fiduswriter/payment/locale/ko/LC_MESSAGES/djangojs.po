@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:56+0000\n"
+"POT-Creation-Date: 2026-12-09 07:49-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,211 +18,184 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: payment/static/js/modules/payment/documents_overview.js:20
+#: assets/js/modules/payment/documents_overview.ts:20
 msgid "Subscription warning"
 msgstr "구독 경고"
 
-#: payment/static/js/modules/payment/documents_overview.js:21
+#: assets/js/modules/payment/documents_overview.ts:21
 msgid ""
 "You have run out of free documents. Sign up for a subscription to create "
 "more documents."
 msgstr "무료 문서가 부족합니다. 더 많은 문서를 작성하려면 구독에 가입하세요."
 
-#: payment/static/js/modules/payment/documents_overview.js:24
+#: assets/js/modules/payment/documents_overview.ts:24
 msgid "Go to subscription page"
 msgstr "구독 페이지로 이동"
 
-#: payment/static/js/modules/payment/menu.js:9
-#: payment/static/js/modules/payment/page.js:92
+#: assets/js/modules/payment/menu.ts:9 assets/js/modules/payment/page.ts:95
 msgid "Modify subscription"
 msgstr "구독 수정"
 
-#: payment/static/js/modules/payment/menu.js:11
+#: assets/js/modules/payment/menu.ts:11
 msgid "Subscription"
 msgstr "신청"
 
-#: payment/static/js/modules/payment/page.js:46
+#: assets/js/modules/payment/page.ts:51
 msgid "Plan overview"
 msgstr "계획 개요"
 
-#: payment/static/js/modules/payment/page.js:94
+#: assets/js/modules/payment/page.ts:97
 msgid ""
 "Please choose whether to update payment details or to cancel your "
 "subscription."
 msgstr "결제 세부정보를 업데이트할지, 구독을 취소할지 선택하세요."
 
-#: payment/static/js/modules/payment/page.js:98
+#: assets/js/modules/payment/page.ts:101
 msgid "Update payment details"
 msgstr "결제 세부정보 업데이트"
 
-#: payment/static/js/modules/payment/page.js:108
+#: assets/js/modules/payment/page.ts:111
 msgid "Cancel subscription"
 msgstr "구독 취소"
 
-#: payment/static/js/modules/payment/page.js:126
+#: assets/js/modules/payment/page.ts:129
 msgid "Plan change not possible"
 msgstr "요금제 변경 불가"
 
-#: payment/static/js/modules/payment/page.js:128
+#: assets/js/modules/payment/page.ts:131
 msgid ""
 "Unfortunately it is not possible to switch plans during the trial period."
 msgstr "아쉽게도 체험 기간 중에는 요금제를 변경할 수 없습니다."
 
-#: payment/static/js/modules/payment/page.js:136
+#: assets/js/modules/payment/page.ts:139
 msgid "Switch subscription"
 msgstr "구독 전환"
 
-#: payment/static/js/modules/payment/page.js:138
+#: assets/js/modules/payment/page.ts:141
 msgid "Do you really want to switch your subscription type?"
 msgstr "정말로 구독 유형을 전환하시겠습니까?"
 
-#: payment/static/js/modules/payment/page.js:142
+#: assets/js/modules/payment/page.ts:145
 msgid "Yes"
 msgstr "예"
 
-#: payment/static/js/modules/payment/prelogin.js:8
-#: payment/static/js/modules/payment/pricing.js:9
+#: assets/js/modules/payment/prelogin.ts:8
+#: assets/js/modules/payment/pricing.ts:10
+#: assets/js/modules/payment/pricing.ts:16
 msgid "Pricing"
 msgstr "가격"
 
-#: payment/static/js/modules/payment/templates.js:10
-msgid "Pricing Guide"
-msgstr "가격 안내"
-
-#: payment/static/js/modules/payment/templates.js:12
-msgid "You can write 2 documents on the Free Plan without any trial period."
-msgstr "무료 플랜에서는 체험 기간 없이 2개의 문서를 작성할 수 있습니다."
-
-#: payment/static/js/modules/payment/templates.js:14
-msgid "If you want to write more documents, you can upgrade your plan below."
-msgstr "더 많은 문서를 작성하고 싶다면 아래 계획을 업그레이드할 수 있습니다."
-
-#: payment/static/js/modules/payment/templates.js:18
-msgid "Basic"
-msgstr "기초적인"
-
-#: payment/static/js/modules/payment/templates.js:19
-msgid "Free Plan"
-msgstr "무료 플랜"
-
-#: payment/static/js/modules/payment/templates.js:21
-msgid "2 free documents"
-msgstr "무료 문서 2개"
-
-#: payment/static/js/modules/payment/templates.js:22
-#: payment/static/js/modules/payment/templates.js:45
-msgid "Unlimited collaborators"
-msgstr "무제한 공동작업자"
-
-#: payment/static/js/modules/payment/templates.js:23
-#: payment/static/js/modules/payment/templates.js:46
-msgid "Unlimited bibliography items"
-msgstr "무제한 참고문헌 항목"
-
-#: payment/static/js/modules/payment/templates.js:24
-#: payment/static/js/modules/payment/templates.js:47
-msgid "Unlimited exports"
-msgstr "무제한 내보내기"
-
-#: payment/static/js/modules/payment/templates.js:30
-#: payment/static/js/modules/payment/templates.js:34
+#: assets/js/modules/payment/templates.ts:27
 msgid "Default"
 msgstr "기본"
 
-#: payment/static/js/modules/payment/templates.js:33
-msgid "Downgrade on "
-msgstr "다운그레이드 "
-
-#: payment/static/js/modules/payment/templates.js:35
-msgid "Current"
-msgstr "현재의"
-
-#: payment/static/js/modules/payment/templates.js:41
-msgid "Premium"
-msgstr "프리미엄"
-
-#: payment/static/js/modules/payment/templates.js:42
-msgid "Paid Plan"
-msgstr "유료 플랜"
-
-#: payment/static/js/modules/payment/templates.js:44
-msgid "Unlimited documents"
-msgstr "무제한 문서"
-
-#: payment/static/js/modules/payment/templates.js:50
-msgid "Monthly payments"
-msgstr "월별 결제"
-
-#: payment/static/js/modules/payment/templates.js:58
-#: payment/static/js/modules/payment/templates.js:78
-#: payment/static/js/modules/payment/templates.js:98
+#: assets/js/modules/payment/templates.ts:30
 msgid "Resubscribe"
 msgstr "재구독"
 
-#: payment/static/js/modules/payment/templates.js:59
-#: payment/static/js/modules/payment/templates.js:79
-#: payment/static/js/modules/payment/templates.js:99
+#: assets/js/modules/payment/templates.ts:30
 msgid "Modify"
 msgstr "수정하다"
 
-#: payment/static/js/modules/payment/templates.js:61
-#: payment/static/js/modules/payment/templates.js:81
-#: payment/static/js/modules/payment/templates.js:101
+#: assets/js/modules/payment/templates.ts:32
 msgid "Sign up"
 msgstr "가입"
 
-#: payment/static/js/modules/payment/templates.js:62
-#: payment/static/js/modules/payment/templates.js:82
-#: payment/static/js/modules/payment/templates.js:102
+#: assets/js/modules/payment/templates.ts:32
 msgid "Switch"
 msgstr "스위치"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "Trial"
 msgstr "재판"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "days"
 msgstr "날"
 
-#: payment/static/js/modules/payment/templates.js:70
-msgid "Semiannual payments"
-msgstr "반기별 지불"
+#: assets/js/modules/payment/templates.ts:100
+msgid "Subscribe now"
+msgstr "지금 구독하기"
 
-#: payment/static/js/modules/payment/templates.js:90
-msgid "Annual payments"
-msgstr "연간 지불금"
-
-#: payment/static/js/modules/payment/templates.js:111
+#: assets/js/modules/payment/templates.ts:103
 msgid "Refunds and cancellation"
 msgstr "환불 및 취소"
 
-#: payment/static/js/modules/payment/templates.js:111
-msgid ""
-"Subscriptions can be cancelled at any time. If a cancellation took place "
-"during the trial period, no charge will be made. Thereafter, subscriptions "
-"are charged in advance and no refunds will be made."
-msgstr ""
-"구독은 언제든지 취소할 수 있습니다. 체험 기간 중에 취소한 경우에는 요금이 부과되지 않습니다. 그 이후에는 구독 요금이 사전에 청구되며"
-" 환불되지 않습니다."
-
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "See"
 msgstr "보다"
 
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "Terms and Conditions"
 msgstr "이용약관"
 
-#: payment/static/js/modules/payment/templates.js:113
-msgid ""
-"Our order process is conducted by our online reseller Paddle.com. Paddle.com"
-" is the Merchant of Record for all our orders. Paddle provides all customer "
-"service inquiries and handles returns."
-msgstr ""
-"우리의 주문 프로세스는 온라인 리셀러 Paddle.com에 의해 수행됩니다. Paddle.com은 모든 주문에 대한 기록된 판매자입니다."
-" Paddle은 모든 고객 서비스 문의를 제공하고 반품을 처리합니다."
+#~ msgid "Pricing Guide"
+#~ msgstr "가격 안내"
+
+#~ msgid "You can write 2 documents on the Free Plan without any trial period."
+#~ msgstr "무료 플랜에서는 체험 기간 없이 2개의 문서를 작성할 수 있습니다."
+
+#~ msgid ""
+#~ "If you want to write more documents, you can upgrade your plan below."
+#~ msgstr ""
+#~ "더 많은 문서를 작성하고 싶다면 아래 계획을 업그레이드할 수 있습니다."
+
+#~ msgid "Basic"
+#~ msgstr "기초적인"
+
+#~ msgid "Free Plan"
+#~ msgstr "무료 플랜"
+
+#~ msgid "2 free documents"
+#~ msgstr "무료 문서 2개"
+
+#~ msgid "Unlimited collaborators"
+#~ msgstr "무제한 공동작업자"
+
+#~ msgid "Unlimited bibliography items"
+#~ msgstr "무제한 참고문헌 항목"
+
+#~ msgid "Unlimited exports"
+#~ msgstr "무제한 내보내기"
+
+#~ msgid "Downgrade on "
+#~ msgstr "다운그레이드 "
+
+#~ msgid "Current"
+#~ msgstr "현재의"
+
+#~ msgid "Premium"
+#~ msgstr "프리미엄"
+
+#~ msgid "Paid Plan"
+#~ msgstr "유료 플랜"
+
+#~ msgid "Unlimited documents"
+#~ msgstr "무제한 문서"
+
+#~ msgid "Monthly payments"
+#~ msgstr "월별 결제"
+
+#~ msgid "Semiannual payments"
+#~ msgstr "반기별 지불"
+
+#~ msgid "Annual payments"
+#~ msgstr "연간 지불금"
+
+#~ msgid ""
+#~ "Subscriptions can be cancelled at any time. If a cancellation took place "
+#~ "during the trial period, no charge will be made. Thereafter, "
+#~ "subscriptions are charged in advance and no refunds will be made."
+#~ msgstr ""
+#~ "구독은 언제든지 취소할 수 있습니다. 체험 기간 중에 취소한 경우에는 요금이 "
+#~ "부과되지 않습니다. 그 이후에는 구독 요금이 사전에 청구되며 환불되지 않습니"
+#~ "다."
+
+#~ msgid ""
+#~ "Our order process is conducted by our online reseller Paddle.com. "
+#~ "Paddle.com is the Merchant of Record for all our orders. Paddle provides "
+#~ "all customer service inquiries and handles returns."
+#~ msgstr ""
+#~ "우리의 주문 프로세스는 온라인 리셀러 Paddle.com에 의해 수행됩니다. "
+#~ "Paddle.com은 모든 주문에 대한 기록된 판매자입니다. Paddle은 모든 고객 서비"
+#~ "스 문의를 제공하고 반품을 처리합니다."

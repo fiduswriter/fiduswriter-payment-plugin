@@ -3,18 +3,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fidus Writer payment\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:48+0000\n"
+"POT-Creation-Date: 2026-12-09 07:49-0600\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: POEditor.com\n"
 
-#: payment/static/js/modules/payment/documents_overview.js:20
+#: assets/js/modules/payment/documents_overview.ts:20
 msgid "Subscription warning"
 msgstr "Предупреждение за абонамент"
 
-#: payment/static/js/modules/payment/documents_overview.js:21
+#: assets/js/modules/payment/documents_overview.ts:21
 msgid ""
 "You have run out of free documents. Sign up for a subscription to create "
 "more documents."
@@ -22,24 +22,23 @@ msgstr ""
 "Изчерпали сте безплатни документи. Регистрирайте се за абонамент, за да "
 "създадете още документи."
 
-#: payment/static/js/modules/payment/documents_overview.js:24
+#: assets/js/modules/payment/documents_overview.ts:24
 msgid "Go to subscription page"
 msgstr "Отидете на страницата за абонаменти"
 
-#: payment/static/js/modules/payment/menu.js:9
-#: payment/static/js/modules/payment/page.js:92
+#: assets/js/modules/payment/menu.ts:9 assets/js/modules/payment/page.ts:95
 msgid "Modify subscription"
 msgstr "Промяна на абонамента"
 
-#: payment/static/js/modules/payment/menu.js:11
+#: assets/js/modules/payment/menu.ts:11
 msgid "Subscription"
 msgstr "абонамент"
 
-#: payment/static/js/modules/payment/page.js:46
+#: assets/js/modules/payment/page.ts:51
 msgid "Plan overview"
 msgstr "Преглед на плана"
 
-#: payment/static/js/modules/payment/page.js:94
+#: assets/js/modules/payment/page.ts:97
 msgid ""
 "Please choose whether to update payment details or to cancel your "
 "subscription."
@@ -47,182 +46,154 @@ msgstr ""
 "Моля, изберете дали да актуализирате данните за плащане или да анулирате "
 "абонамента си."
 
-#: payment/static/js/modules/payment/page.js:98
+#: assets/js/modules/payment/page.ts:101
 msgid "Update payment details"
 msgstr "Актуализирайте данните за плащане"
 
-#: payment/static/js/modules/payment/page.js:108
+#: assets/js/modules/payment/page.ts:111
 msgid "Cancel subscription"
 msgstr "Анулиране на абонамента"
 
-#: payment/static/js/modules/payment/page.js:126
+#: assets/js/modules/payment/page.ts:129
 msgid "Plan change not possible"
 msgstr "Промяната на плана не е възможна"
 
-#: payment/static/js/modules/payment/page.js:128
+#: assets/js/modules/payment/page.ts:131
 msgid ""
 "Unfortunately it is not possible to switch plans during the trial period."
 msgstr "За съжаление не е възможно смяната на плановете през пробния период."
 
-#: payment/static/js/modules/payment/page.js:136
+#: assets/js/modules/payment/page.ts:139
 msgid "Switch subscription"
 msgstr "Превключване на абонамента"
 
-#: payment/static/js/modules/payment/page.js:138
+#: assets/js/modules/payment/page.ts:141
 msgid "Do you really want to switch your subscription type?"
 msgstr "Наистина ли искате да смените типа на абонамента си?"
 
-#: payment/static/js/modules/payment/page.js:142
+#: assets/js/modules/payment/page.ts:145
 msgid "Yes"
 msgstr "да"
 
-#: payment/static/js/modules/payment/prelogin.js:8
-#: payment/static/js/modules/payment/pricing.js:9
+#: assets/js/modules/payment/prelogin.ts:8
+#: assets/js/modules/payment/pricing.ts:10
+#: assets/js/modules/payment/pricing.ts:16
 msgid "Pricing"
 msgstr "Ценообразуване"
 
-#: payment/static/js/modules/payment/templates.js:10
-msgid "Pricing Guide"
-msgstr "Ръководство за ценообразуване"
-
-#: payment/static/js/modules/payment/templates.js:12
-msgid "You can write 2 documents on the Free Plan without any trial period."
-msgstr ""
-"Можете да напишете 2 документа на безплатния план без изпитателен период."
-
-#: payment/static/js/modules/payment/templates.js:14
-msgid "If you want to write more documents, you can upgrade your plan below."
-msgstr ""
-"Ако искате да напишете още документи, можете да надстроите плана си по-долу."
-
-#: payment/static/js/modules/payment/templates.js:18
-msgid "Basic"
-msgstr "Основен"
-
-#: payment/static/js/modules/payment/templates.js:19
-msgid "Free Plan"
-msgstr "Безплатен план"
-
-#: payment/static/js/modules/payment/templates.js:21
-msgid "2 free documents"
-msgstr "2 безплатни документа"
-
-#: payment/static/js/modules/payment/templates.js:22
-#: payment/static/js/modules/payment/templates.js:45
-msgid "Unlimited collaborators"
-msgstr "Неограничени сътрудници"
-
-#: payment/static/js/modules/payment/templates.js:23
-#: payment/static/js/modules/payment/templates.js:46
-msgid "Unlimited bibliography items"
-msgstr "Неограничени библиографски елементи"
-
-#: payment/static/js/modules/payment/templates.js:24
-#: payment/static/js/modules/payment/templates.js:47
-msgid "Unlimited exports"
-msgstr "Неограничен износ"
-
-#: payment/static/js/modules/payment/templates.js:30
-#: payment/static/js/modules/payment/templates.js:34
+#: assets/js/modules/payment/templates.ts:27
 msgid "Default"
 msgstr "По подразбиране"
 
-#: payment/static/js/modules/payment/templates.js:33
-msgid "Downgrade on "
-msgstr "Намаляване на "
-
-#: payment/static/js/modules/payment/templates.js:35
-msgid "Current"
-msgstr "Текущ"
-
-#: payment/static/js/modules/payment/templates.js:41
-msgid "Premium"
-msgstr "Premium"
-
-#: payment/static/js/modules/payment/templates.js:42
-msgid "Paid Plan"
-msgstr "Платен план"
-
-#: payment/static/js/modules/payment/templates.js:44
-msgid "Unlimited documents"
-msgstr "Неограничени документи"
-
-#: payment/static/js/modules/payment/templates.js:50
-msgid "Monthly payments"
-msgstr "Месечни плащания"
-
-#: payment/static/js/modules/payment/templates.js:58
-#: payment/static/js/modules/payment/templates.js:78
-#: payment/static/js/modules/payment/templates.js:98
+#: assets/js/modules/payment/templates.ts:30
 msgid "Resubscribe"
 msgstr "подновя абонамента си"
 
-#: payment/static/js/modules/payment/templates.js:59
-#: payment/static/js/modules/payment/templates.js:79
-#: payment/static/js/modules/payment/templates.js:99
+#: assets/js/modules/payment/templates.ts:30
 msgid "Modify"
 msgstr "Промени"
 
-#: payment/static/js/modules/payment/templates.js:61
-#: payment/static/js/modules/payment/templates.js:81
-#: payment/static/js/modules/payment/templates.js:101
+#: assets/js/modules/payment/templates.ts:32
 msgid "Sign up"
 msgstr "Регистрирай се"
 
-#: payment/static/js/modules/payment/templates.js:62
-#: payment/static/js/modules/payment/templates.js:82
-#: payment/static/js/modules/payment/templates.js:102
+#: assets/js/modules/payment/templates.ts:32
 msgid "Switch"
 msgstr "ключ"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "Trial"
 msgstr "Пробен период"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "days"
 msgstr "дни"
 
-#: payment/static/js/modules/payment/templates.js:70
-msgid "Semiannual payments"
-msgstr "Полугодишни плащания"
+#: assets/js/modules/payment/templates.ts:100
+msgid "Subscribe now"
+msgstr "Абонирай сега"
 
-#: payment/static/js/modules/payment/templates.js:90
-msgid "Annual payments"
-msgstr "Годишни плащания"
-
-#: payment/static/js/modules/payment/templates.js:111
+#: assets/js/modules/payment/templates.ts:103
 msgid "Refunds and cancellation"
 msgstr "Възстановяване на суми и анулиране"
 
-#: payment/static/js/modules/payment/templates.js:111
-msgid ""
-"Subscriptions can be cancelled at any time. If a cancellation took place "
-"during the trial period, no charge will be made. Thereafter, subscriptions "
-"are charged in advance and no refunds will be made."
-msgstr ""
-"Абонаментите могат да бъдат анулирани по всяко време. Ако през пробния "
-"период се извърши анулиране, няма да бъде таксувано. След това абонаментите "
-"се таксуват предварително и няма да се възстановяват суми."
-
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "See"
 msgstr "виждам"
 
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "Terms and Conditions"
 msgstr "Правила и условия"
 
-#: payment/static/js/modules/payment/templates.js:113
-msgid ""
-"Our order process is conducted by our online reseller Paddle.com. Paddle.com"
-" is the Merchant of Record for all our orders. Paddle provides all customer "
-"service inquiries and handles returns."
-msgstr ""
-"Процесът на поръчка се провежда от нашия онлайн дистрибутор Paddle.com. "
-"Paddle.com е Търговският рекорд за всички наши поръчки. Paddle предоставя "
-"всички запитвания за обслужване на клиенти и обработва връщания."
+#~ msgid "Pricing Guide"
+#~ msgstr "Ръководство за ценообразуване"
+
+#~ msgid "You can write 2 documents on the Free Plan without any trial period."
+#~ msgstr ""
+#~ "Можете да напишете 2 документа на безплатния план без изпитателен период."
+
+#~ msgid ""
+#~ "If you want to write more documents, you can upgrade your plan below."
+#~ msgstr ""
+#~ "Ако искате да напишете още документи, можете да надстроите плана си по-"
+#~ "долу."
+
+#~ msgid "Basic"
+#~ msgstr "Основен"
+
+#~ msgid "Free Plan"
+#~ msgstr "Безплатен план"
+
+#~ msgid "2 free documents"
+#~ msgstr "2 безплатни документа"
+
+#~ msgid "Unlimited collaborators"
+#~ msgstr "Неограничени сътрудници"
+
+#~ msgid "Unlimited bibliography items"
+#~ msgstr "Неограничени библиографски елементи"
+
+#~ msgid "Unlimited exports"
+#~ msgstr "Неограничен износ"
+
+#~ msgid "Downgrade on "
+#~ msgstr "Намаляване на "
+
+#~ msgid "Current"
+#~ msgstr "Текущ"
+
+#~ msgid "Premium"
+#~ msgstr "Premium"
+
+#~ msgid "Paid Plan"
+#~ msgstr "Платен план"
+
+#~ msgid "Unlimited documents"
+#~ msgstr "Неограничени документи"
+
+#~ msgid "Monthly payments"
+#~ msgstr "Месечни плащания"
+
+#~ msgid "Semiannual payments"
+#~ msgstr "Полугодишни плащания"
+
+#~ msgid "Annual payments"
+#~ msgstr "Годишни плащания"
+
+#~ msgid ""
+#~ "Subscriptions can be cancelled at any time. If a cancellation took place "
+#~ "during the trial period, no charge will be made. Thereafter, "
+#~ "subscriptions are charged in advance and no refunds will be made."
+#~ msgstr ""
+#~ "Абонаментите могат да бъдат анулирани по всяко време. Ако през пробния "
+#~ "период се извърши анулиране, няма да бъде таксувано. След това "
+#~ "абонаментите се таксуват предварително и няма да се възстановяват суми."
+
+#~ msgid ""
+#~ "Our order process is conducted by our online reseller Paddle.com. "
+#~ "Paddle.com is the Merchant of Record for all our orders. Paddle provides "
+#~ "all customer service inquiries and handles returns."
+#~ msgstr ""
+#~ "Процесът на поръчка се провежда от нашия онлайн дистрибутор Paddle.com. "
+#~ "Paddle.com е Търговският рекорд за всички наши поръчки. Paddle предоставя "
+#~ "всички запитвания за обслужване на клиенти и обработва връщания."

@@ -1,114 +1,107 @@
+import {escapeText} from "fwtoolkit"
+
+import type {PricingConfig, PricingPlan} from "./pricing_config"
+
+/** The state of the subscription of the current user. */
+export interface SubscriptionState {
+    subscribed?: string | false
+    subscription_end?: string
+}
+
+/** The Paddle price information of a paid plan. */
+export interface PaddlePlanInfo {
+    id: string
+    price: string
+    trial?: number
+}
+
+const buttonLabel = (
+    plan: PricingPlan,
+    {subscribed, subscription_end}: SubscriptionState,
+    infoOnly: boolean
+): string => {
+    if (plan.button_label) {
+        return plan.button_label
+    }
+    if (infoOnly) {
+        return gettext("Default")
+    }
+    if (subscribed === plan.id) {
+        return subscription_end ? gettext("Resubscribe") : gettext("Modify")
+    }
+    return !subscribed ? gettext("Sign up") : gettext("Switch")
+}
+
+/**
+ * The pricing page.
+ *
+ * The plan cards are rendered from the operator configuration; only the
+ * fixed chrome around them is translated.
+ */
 export const advertisementTemplate = ({
+    config,
+    paddleInfo,
     subscribed,
-    monthly,
-    sixmonths,
-    annual,
     subscription_end,
     infoOnly = false
-}) => `
+}: {
+    config: PricingConfig
+    paddleInfo?: Record<string, PaddlePlanInfo>
+    subscribed?: string | false
+    subscription_end?: string
+    infoOnly?: boolean
+}): string => {
+    const state: SubscriptionState = {subscribed, subscription_end}
+    const plans = config.plans
+        .slice()
+        .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
+    return `
 <div class="pricing-guide${infoOnly ? " info-only" : ""}">
-    <h1>${gettext("Pricing Guide")}</h1>
+    <h1>${escapeText(config.title)}</h1>
     <p>
-        ${gettext("You can write 2 documents on the Free Plan without any trial period.")}
-        <br>
-        ${gettext("If you want to write more documents, you can upgrade your plan below.")}
+        ${escapeText(config.intro).replace(/\n/g, "<br>")}
     </p>
     <div class="price-boxes">
-        <div class="price-box">
-            <h3>${gettext("Basic")}</h3>
-            <h2>${gettext("Free Plan")}</h2>
-            <ul class="fa-ul">
-                <li><i class="fa-li fa fa-check"></i>${gettext("2 free documents")}</li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited collaborators")}</li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited bibliography items")}</li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited exports")}</li>
-            </ul>
-            <div class="price-offer">
-                <button${subscribed && !subscription_end ? ' class="subscription"' : ""}>
-                ${
-                    infoOnly
-                        ? gettext("Default")
-                        : subscribed
-                          ? subscription_end
-                              ? gettext("Downgrade on ") + subscription_end
-                              : gettext("Default")
-                          : gettext("Current")
-                }
-                </button>
-            </div>
-        </div>
-        <div class="price-box upgrade">
-            <h3>${gettext("Premium")}</h3>
-            <h2>${gettext("Paid Plan")}</h2>
-            <ul class="fa-ul">
-                <li><i class="fa-li fa fa-check"></i><strong>${gettext("Unlimited documents")}</strong></li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited collaborators")}</li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited bibliography items")}</li>
-                <li><i class="fa-li fa fa-check"></i>${gettext("Unlimited exports")}</li>
-            </ul>
-            <div class="price-offer">
-                <p><strong>${gettext("Monthly payments")}</strong></p>
-                <button class="subscription monthly${subscribed === "monthly" ? " current" : ""}">
-                    ${
-                        infoOnly
-                            ? ""
-                            : `${
-                                  subscribed === "monthly"
-                                      ? subscription_end
-                                          ? gettext("Resubscribe")
-                                          : gettext("Modify")
-                                      : !subscribed
-                                        ? gettext("Sign up")
-                                        : gettext("Switch")
-                              }: `
-                    }
-                    ${monthly.price}
-                </button>
-                ${monthly.trial ? `<div>${gettext("Trial")}: ${monthly.trial} ${gettext("days")}</div>` : ""}
-            </div>
-            <div class="price-offer">
-                <p><strong>${gettext("Semiannual payments")}</strong></p>
-                <button class="subscription sixmonths${subscribed === "sixmonths" ? " current" : ""}">
-                    ${
-                        infoOnly
-                            ? ""
-                            : `${
-                                  subscribed === "sixmonths"
-                                      ? subscription_end
-                                          ? gettext("Resubscribe")
-                                          : gettext("Modify")
-                                      : !subscribed
-                                        ? gettext("Sign up")
-                                        : gettext("Switch")
-                              }: `
-                    }
-                    ${sixmonths.price}
-                </button>
-                ${sixmonths.trial ? `<div>${gettext("Trial")}: ${sixmonths.trial} ${gettext("days")}</div>` : ""}
-            </div>
-            <div class="price-offer">
-                <p><strong>${gettext("Annual payments")}</strong></p>
-                <button class="subscription annual${subscribed === "annual" ? " current" : ""}">
-                    ${
-                        infoOnly
-                            ? ""
-                            : `${
-                                  subscribed === "annual"
-                                      ? subscription_end
-                                          ? gettext("Resubscribe")
-                                          : gettext("Modify")
-                                      : !subscribed
-                                        ? gettext("Sign up")
-                                        : gettext("Switch")
-                              }: `
-                    }
-                    ${annual.price}
-                </button>
-                ${annual.trial ? `<div>${gettext("Trial")}: ${annual.trial} ${gettext("days")}</div>` : ""}
-            </div>
-        </div>
+        ${plans
+            .map(plan => {
+                const isCurrent = subscribed === plan.id
+                const label = buttonLabel(plan, state, infoOnly)
+                const paddlePlan = paddleInfo?.[plan.id]
+                const price = plan.price_label || paddlePlan?.price || ""
+                const trial = paddlePlan?.trial
+                return `<div class="price-box${plan.highlight ? " upgrade" : ""}${
+                    isCurrent ? " current" : ""
+                }">
+                ${plan.badge ? `<div class="price-badge">${escapeText(plan.badge)}</div>` : ""}
+                <h3>${escapeText(plan.tier)}</h3>
+                <h2>${escapeText(plan.name)}</h2>
+                ${plan.description ? `<p class="price-description">${escapeText(plan.description)}</p>` : ""}
+                <ul class="fa-ul">
+                    ${(plan.features || [])
+                        .map(
+                            feature =>
+                                `<li><i class="fa-li fa fa-check"></i>${escapeText(feature)}</li>`
+                        )
+                        .join("")}
+                </ul>
+                <div class="price-offer">
+                    <button class="subscription ${escapeText(plan.id)}${isCurrent ? " current" : ""}"${infoOnly ? " disabled" : ""}>
+                        ${infoOnly ? "" : escapeText(label)}
+                        ${price ? escapeText(price) : ""}
+                    </button>
+                    ${trial ? `<div>${gettext("Trial")}: ${trial} ${gettext("days")}</div>` : ""}
+                </div>
+            </div>`
+            })
+            .join("")}
     </div>
-    <p><strong>${gettext("Refunds and cancellation")}</strong>: ${gettext("Subscriptions can be cancelled at any time. If a cancellation took place during the trial period, no charge will be made. Thereafter, subscriptions are charged in advance and no refunds will be made.")}
-    ${gettext("See")} <a href="/pages/terms/">${gettext("Terms and Conditions")}</a>.</p>
-    <p>${gettext("Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns.")}</p>
+    ${
+        infoOnly
+            ? `<div class="price-cta"><a class="fw-button fw-green fw-large" href="/payment/">${escapeText(config.cta_label || gettext("Subscribe now"))}</a></div>`
+            : ""
+    }
+    <p><strong>${gettext("Refunds and cancellation")}</strong>: ${escapeText(config.legal_refund)}</p>
+    <p>${escapeText(config.legal_reseller)}</p>
+    <p>${gettext("See")} <a href="${escapeText(config.terms_url)}">${gettext("Terms and Conditions")}</a>.</p>
 </div>`
+}

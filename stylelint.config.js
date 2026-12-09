@@ -44,9 +44,15 @@ const fidusWriterPath = getFidusWriterPath()
 // exist. In CI the plugin pre-commit job installs fiduswriter as a pip
 // package whose static-libs/ has not been generated (that happens during
 // npm setup), so both candidate files may be missing there.
+// The Design 5 semantic tokens (--fw-accent, --fw-brand, --fw-space-*,
+// --fw-text-*) are defined in tokens.css; colors.css only holds legacy
+// aliases that reference them, so both files are needed to resolve the
+// var() chains.
 const cssImportFrom = [
     path.join(fidusWriterPath, "static-libs/css/fwtoolkit/colors.css"),
-    path.join(fidusWriterPath, "static-libs/css/colors.css")
+    path.join(fidusWriterPath, "static-libs/css/fwtoolkit/tokens.css"),
+    path.join(fidusWriterPath, "static-libs/css/colors.css"),
+    path.join(fidusWriterPath, "static-libs/css/tokens.css")
 ].filter(cssPath => fs.existsSync(cssPath))
 
 const rules = {

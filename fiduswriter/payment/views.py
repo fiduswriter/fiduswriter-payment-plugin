@@ -17,12 +17,29 @@ from .validate import validate_webhook_request
 @ajax_required
 def get_paddle_info(request):
     response = {}
-    if hasattr(settings, "PADDLE_SANDBOX") and settings.PADDLE_SANDBOX is True:
+    if getattr(settings, "PADDLE_SANDBOX", False) is True:
         response["sandbox"] = True
-    response["vendor_id"] = settings.PADDLE_VENDOR_ID
-    response["monthly_plan_id"] = settings.PADDLE_MONTHLY_PLAN_ID
-    response["six_months_plan_id"] = settings.PADDLE_SIX_MONTHS_PLAN_ID
-    response["annual_plan_id"] = settings.PADDLE_ANNUAL_PLAN_ID
+    vendor_id = getattr(settings, "PADDLE_VENDOR_ID", None)
+    monthly_plan_id = getattr(settings, "PADDLE_MONTHLY_PLAN_ID", None)
+    six_months_plan_id = getattr(settings, "PADDLE_SIX_MONTHS_PLAN_ID", None)
+    annual_plan_id = getattr(settings, "PADDLE_ANNUAL_PLAN_ID", None)
+    if not all(
+        [
+            vendor_id,
+            monthly_plan_id,
+            six_months_plan_id,
+            annual_plan_id,
+        ]
+    ):
+        # Paddle is not configured. The frontend renders the pricing page
+        # without prices instead of failing.
+        response["configured"] = False
+        return JsonResponse(response, status=200)
+    response["configured"] = True
+    response["vendor_id"] = vendor_id
+    response["monthly_plan_id"] = monthly_plan_id
+    response["six_months_plan_id"] = six_months_plan_id
+    response["annual_plan_id"] = annual_plan_id
     return JsonResponse(response, status=200)
 
 
@@ -61,8 +78,8 @@ async def update_subscription(request):
         return HttpResponseForbidden()
     data = {
         "plan_id": request.JSON["plan_id"],
-        "vendor_id": settings.PADDLE_VENDOR_ID,
-        "vendor_auth_code": settings.PADDLE_API_KEY,
+        "vendor_id": getattr(settings, "PADDLE_VENDOR_ID", ""),
+        "vendor_auth_code": getattr(settings, "PADDLE_API_KEY", ""),
         "subscription_id": customer.subscription_id,
     }
     headers = {"Content-Type": "application/x-www-form-urlencoded"}
@@ -105,11 +122,12 @@ def webhook(request):
     if not user:
         return JsonResponse({}, status=status)
     subscription_plan_id = int(request.POST["subscription_plan_id"])
-    if int(subscription_plan_id) not in [
-        settings.PADDLE_MONTHLY_PLAN_ID,
-        settings.PADDLE_SIX_MONTHS_PLAN_ID,
-        settings.PADDLE_ANNUAL_PLAN_ID,
-    ]:
+    known_plan_ids = [
+        getattr(settings, "PADDLE_MONTHLY_PLAN_ID", None),
+        getattr(settings, "PADDLE_SIX_MONTHS_PLAN_ID", None),
+        getattr(settings, "PADDLE_ANNUAL_PLAN_ID", None),
+    ]
+    if subscription_plan_id not in known_plan_ids:
         return JsonResponse({}, status=status)
     if alert_name == "subscription_created":
         # Delete old customers, if any
@@ -136,11 +154,12 @@ def webhook(request):
     else:
         customer.cancel_url = request.POST["cancel_url"]
         customer.update_url = request.POST["update_url"]
-    if int(customer.subscription_plan_id) == settings.PADDLE_ANNUAL_PLAN_ID:
+    if int(customer.subscription_plan_id) == getattr(
+        settings, "PADDLE_ANNUAL_PLAN_ID", None
+    ):
         customer.subscription_type = "annual"
-    elif (
-        int(customer.subscription_plan_id)
-        == settings.PADDLE_SIX_MONTHS_PLAN_ID
+    elif int(customer.subscription_plan_id) == getattr(
+        settings, "PADDLE_SIX_MONTHS_PLAN_ID", None
     ):
         customer.subscription_type = "sixmonths"
     else:

@@ -3,18 +3,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Fidus Writer payment\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:49+0000\n"
+"POT-Creation-Date: 2026-12-09 07:49-0600\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: POEditor.com\n"
 
-#: payment/static/js/modules/payment/documents_overview.js:20
+#: assets/js/modules/payment/documents_overview.ts:20
 msgid "Subscription warning"
 msgstr "Avviso di abbonamento"
 
-#: payment/static/js/modules/payment/documents_overview.js:21
+#: assets/js/modules/payment/documents_overview.ts:21
 msgid ""
 "You have run out of free documents. Sign up for a subscription to create "
 "more documents."
@@ -22,208 +22,178 @@ msgstr ""
 "Hai esaurito i documenti gratuiti. Iscriviti per un abbonamento per creare "
 "più documenti."
 
-#: payment/static/js/modules/payment/documents_overview.js:24
+#: assets/js/modules/payment/documents_overview.ts:24
 msgid "Go to subscription page"
 msgstr "Vai alla pagina di abbonamento"
 
-#: payment/static/js/modules/payment/menu.js:9
-#: payment/static/js/modules/payment/page.js:92
+#: assets/js/modules/payment/menu.ts:9 assets/js/modules/payment/page.ts:95
 msgid "Modify subscription"
 msgstr "Modifica abbonamento"
 
-#: payment/static/js/modules/payment/menu.js:11
+#: assets/js/modules/payment/menu.ts:11
 msgid "Subscription"
 msgstr "Sottoscrizione"
 
-#: payment/static/js/modules/payment/page.js:46
+#: assets/js/modules/payment/page.ts:51
 msgid "Plan overview"
 msgstr "Panoramica del piano"
 
-#: payment/static/js/modules/payment/page.js:94
+#: assets/js/modules/payment/page.ts:97
 msgid ""
 "Please choose whether to update payment details or to cancel your "
 "subscription."
 msgstr ""
 "Scegli se aggiornare i dettagli di pagamento o annullare l'abbonamento."
 
-#: payment/static/js/modules/payment/page.js:98
+#: assets/js/modules/payment/page.ts:101
 msgid "Update payment details"
 msgstr "Aggiorna i dettagli di pagamento"
 
-#: payment/static/js/modules/payment/page.js:108
+#: assets/js/modules/payment/page.ts:111
 msgid "Cancel subscription"
 msgstr "Annullare l'iscrizione"
 
-#: payment/static/js/modules/payment/page.js:126
+#: assets/js/modules/payment/page.ts:129
 msgid "Plan change not possible"
 msgstr "Il cambio di piano non è possibile"
 
-#: payment/static/js/modules/payment/page.js:128
+#: assets/js/modules/payment/page.ts:131
 msgid ""
 "Unfortunately it is not possible to switch plans during the trial period."
 msgstr "Purtroppo non è possibile cambiare piano durante il periodo di prova."
 
-#: payment/static/js/modules/payment/page.js:136
+#: assets/js/modules/payment/page.ts:139
 msgid "Switch subscription"
 msgstr "Cambia abbonamento"
 
-#: payment/static/js/modules/payment/page.js:138
+#: assets/js/modules/payment/page.ts:141
 msgid "Do you really want to switch your subscription type?"
 msgstr "Vuoi davvero cambiare il tipo di abbonamento?"
 
-#: payment/static/js/modules/payment/page.js:142
+#: assets/js/modules/payment/page.ts:145
 msgid "Yes"
 msgstr "sì"
 
-#: payment/static/js/modules/payment/prelogin.js:8
-#: payment/static/js/modules/payment/pricing.js:9
+#: assets/js/modules/payment/prelogin.ts:8
+#: assets/js/modules/payment/pricing.ts:10
+#: assets/js/modules/payment/pricing.ts:16
 msgid "Pricing"
 msgstr "Prezzi"
 
-#: payment/static/js/modules/payment/templates.js:10
-msgid "Pricing Guide"
-msgstr "Guida ai prezzi"
-
-#: payment/static/js/modules/payment/templates.js:12
-msgid "You can write 2 documents on the Free Plan without any trial period."
-msgstr ""
-"Puoi scrivere 2 documenti sul piano gratuito senza alcun periodo di prova."
-
-#: payment/static/js/modules/payment/templates.js:14
-msgid "If you want to write more documents, you can upgrade your plan below."
-msgstr ""
-"Se vuoi scrivere più documenti, puoi aggiornare il tuo piano di seguito."
-
-#: payment/static/js/modules/payment/templates.js:18
-msgid "Basic"
-msgstr "Di base"
-
-#: payment/static/js/modules/payment/templates.js:19
-msgid "Free Plan"
-msgstr "Piano gratuito"
-
-#: payment/static/js/modules/payment/templates.js:21
-msgid "2 free documents"
-msgstr "2 documenti gratuiti"
-
-#: payment/static/js/modules/payment/templates.js:22
-#: payment/static/js/modules/payment/templates.js:45
-msgid "Unlimited collaborators"
-msgstr "Collaboratori illimitati"
-
-#: payment/static/js/modules/payment/templates.js:23
-#: payment/static/js/modules/payment/templates.js:46
-msgid "Unlimited bibliography items"
-msgstr "Articoli bibliografici illimitati"
-
-#: payment/static/js/modules/payment/templates.js:24
-#: payment/static/js/modules/payment/templates.js:47
-msgid "Unlimited exports"
-msgstr "Esportazioni illimitate"
-
-#: payment/static/js/modules/payment/templates.js:30
-#: payment/static/js/modules/payment/templates.js:34
+#: assets/js/modules/payment/templates.ts:27
 msgid "Default"
 msgstr "Predefinito"
 
-#: payment/static/js/modules/payment/templates.js:33
-msgid "Downgrade on "
-msgstr "Esegui il downgrade "
-
-#: payment/static/js/modules/payment/templates.js:35
-msgid "Current"
-msgstr "attuale"
-
-#: payment/static/js/modules/payment/templates.js:41
-msgid "Premium"
-msgstr "premio"
-
-#: payment/static/js/modules/payment/templates.js:42
-msgid "Paid Plan"
-msgstr "Piano a pagamento"
-
-#: payment/static/js/modules/payment/templates.js:44
-msgid "Unlimited documents"
-msgstr "Documenti illimitati"
-
-#: payment/static/js/modules/payment/templates.js:50
-msgid "Monthly payments"
-msgstr "Pagamenti mensili"
-
-#: payment/static/js/modules/payment/templates.js:58
-#: payment/static/js/modules/payment/templates.js:78
-#: payment/static/js/modules/payment/templates.js:98
+#: assets/js/modules/payment/templates.ts:30
 msgid "Resubscribe"
 msgstr "riabbonarti"
 
-#: payment/static/js/modules/payment/templates.js:59
-#: payment/static/js/modules/payment/templates.js:79
-#: payment/static/js/modules/payment/templates.js:99
+#: assets/js/modules/payment/templates.ts:30
 msgid "Modify"
 msgstr "Modificare"
 
-#: payment/static/js/modules/payment/templates.js:61
-#: payment/static/js/modules/payment/templates.js:81
-#: payment/static/js/modules/payment/templates.js:101
+#: assets/js/modules/payment/templates.ts:32
 msgid "Sign up"
 msgstr "Iscriviti"
 
-#: payment/static/js/modules/payment/templates.js:62
-#: payment/static/js/modules/payment/templates.js:82
-#: payment/static/js/modules/payment/templates.js:102
+#: assets/js/modules/payment/templates.ts:32
 msgid "Switch"
 msgstr "Interruttore"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "Trial"
 msgstr "Prova"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "days"
 msgstr "giorni"
 
-#: payment/static/js/modules/payment/templates.js:70
-msgid "Semiannual payments"
-msgstr "Pagamenti semestrali"
+#: assets/js/modules/payment/templates.ts:100
+msgid "Subscribe now"
+msgstr "Abbonati ora"
 
-#: payment/static/js/modules/payment/templates.js:90
-msgid "Annual payments"
-msgstr "Pagamenti annuali"
-
-#: payment/static/js/modules/payment/templates.js:111
+#: assets/js/modules/payment/templates.ts:103
 msgid "Refunds and cancellation"
 msgstr "Rimborsi e cancellazioni"
 
-#: payment/static/js/modules/payment/templates.js:111
-msgid ""
-"Subscriptions can be cancelled at any time. If a cancellation took place "
-"during the trial period, no charge will be made. Thereafter, subscriptions "
-"are charged in advance and no refunds will be made."
-msgstr ""
-"Le iscrizioni possono essere cancellate in qualsiasi momento. In caso di "
-"cancellazione durante il periodo di prova, non verrà addebitato alcun costo."
-" Successivamente, gli abbonamenti vengono addebitati in anticipo e non "
-"verranno effettuati rimborsi."
-
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "See"
 msgstr "Vedere"
 
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "Terms and Conditions"
 msgstr "Termini e condizioni"
 
-#: payment/static/js/modules/payment/templates.js:113
-msgid ""
-"Our order process is conducted by our online reseller Paddle.com. Paddle.com"
-" is the Merchant of Record for all our orders. Paddle provides all customer "
-"service inquiries and handles returns."
-msgstr ""
-"Il nostro processo di ordine è condotto dal nostro rivenditore online "
-"Paddle.com. Paddle.com è il commerciante del record per tutti i nostri "
-"ordini. Paddle fornisce tutte le richieste del servizio clienti e gestisce i"
-" resi."
+#~ msgid "Pricing Guide"
+#~ msgstr "Guida ai prezzi"
+
+#~ msgid "You can write 2 documents on the Free Plan without any trial period."
+#~ msgstr ""
+#~ "Puoi scrivere 2 documenti sul piano gratuito senza alcun periodo di prova."
+
+#~ msgid ""
+#~ "If you want to write more documents, you can upgrade your plan below."
+#~ msgstr ""
+#~ "Se vuoi scrivere più documenti, puoi aggiornare il tuo piano di seguito."
+
+#~ msgid "Basic"
+#~ msgstr "Di base"
+
+#~ msgid "Free Plan"
+#~ msgstr "Piano gratuito"
+
+#~ msgid "2 free documents"
+#~ msgstr "2 documenti gratuiti"
+
+#~ msgid "Unlimited collaborators"
+#~ msgstr "Collaboratori illimitati"
+
+#~ msgid "Unlimited bibliography items"
+#~ msgstr "Articoli bibliografici illimitati"
+
+#~ msgid "Unlimited exports"
+#~ msgstr "Esportazioni illimitate"
+
+#~ msgid "Downgrade on "
+#~ msgstr "Esegui il downgrade "
+
+#~ msgid "Current"
+#~ msgstr "attuale"
+
+#~ msgid "Premium"
+#~ msgstr "premio"
+
+#~ msgid "Paid Plan"
+#~ msgstr "Piano a pagamento"
+
+#~ msgid "Unlimited documents"
+#~ msgstr "Documenti illimitati"
+
+#~ msgid "Monthly payments"
+#~ msgstr "Pagamenti mensili"
+
+#~ msgid "Semiannual payments"
+#~ msgstr "Pagamenti semestrali"
+
+#~ msgid "Annual payments"
+#~ msgstr "Pagamenti annuali"
+
+#~ msgid ""
+#~ "Subscriptions can be cancelled at any time. If a cancellation took place "
+#~ "during the trial period, no charge will be made. Thereafter, "
+#~ "subscriptions are charged in advance and no refunds will be made."
+#~ msgstr ""
+#~ "Le iscrizioni possono essere cancellate in qualsiasi momento. In caso di "
+#~ "cancellazione durante il periodo di prova, non verrà addebitato alcun "
+#~ "costo. Successivamente, gli abbonamenti vengono addebitati in anticipo e "
+#~ "non verranno effettuati rimborsi."
+
+#~ msgid ""
+#~ "Our order process is conducted by our online reseller Paddle.com. "
+#~ "Paddle.com is the Merchant of Record for all our orders. Paddle provides "
+#~ "all customer service inquiries and handles returns."
+#~ msgstr ""
+#~ "Il nostro processo di ordine è condotto dal nostro rivenditore online "
+#~ "Paddle.com. Paddle.com è il commerciante del record per tutti i nostri "
+#~ "ordini. Paddle fornisce tutte le richieste del servizio clienti e "
+#~ "gestisce i resi."

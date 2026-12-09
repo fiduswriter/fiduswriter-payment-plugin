@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:52+0000\n"
+"POT-Creation-Date: 2026-12-09 07:49-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: payment/static/js/modules/payment/documents_overview.js:20
+#: assets/js/modules/payment/documents_overview.ts:20
 msgid "Subscription warning"
 msgstr "Prenumerationsvarning"
 
-#: payment/static/js/modules/payment/documents_overview.js:21
+#: assets/js/modules/payment/documents_overview.ts:21
 msgid ""
 "You have run out of free documents. Sign up for a subscription to create "
 "more documents."
@@ -30,205 +30,175 @@ msgstr ""
 "Du har slut på gratisdokument. Registrera dig för en prenumeration för att "
 "skapa fler dokument."
 
-#: payment/static/js/modules/payment/documents_overview.js:24
+#: assets/js/modules/payment/documents_overview.ts:24
 msgid "Go to subscription page"
 msgstr "Gå till prenumerationssidan"
 
-#: payment/static/js/modules/payment/menu.js:9
-#: payment/static/js/modules/payment/page.js:92
+#: assets/js/modules/payment/menu.ts:9 assets/js/modules/payment/page.ts:95
 msgid "Modify subscription"
 msgstr "Ändra prenumeration"
 
-#: payment/static/js/modules/payment/menu.js:11
+#: assets/js/modules/payment/menu.ts:11
 msgid "Subscription"
 msgstr "Prenumeration"
 
-#: payment/static/js/modules/payment/page.js:46
+#: assets/js/modules/payment/page.ts:51
 msgid "Plan overview"
 msgstr "Planöversikt"
 
-#: payment/static/js/modules/payment/page.js:94
+#: assets/js/modules/payment/page.ts:97
 msgid ""
 "Please choose whether to update payment details or to cancel your "
 "subscription."
 msgstr ""
-"Vänligen välj om du vill uppdatera betalningsinformationen eller avbryta din"
-" prenumeration."
+"Vänligen välj om du vill uppdatera betalningsinformationen eller avbryta din "
+"prenumeration."
 
-#: payment/static/js/modules/payment/page.js:98
+#: assets/js/modules/payment/page.ts:101
 msgid "Update payment details"
 msgstr "Uppdatera betalningsinformation"
 
-#: payment/static/js/modules/payment/page.js:108
+#: assets/js/modules/payment/page.ts:111
 msgid "Cancel subscription"
 msgstr "Avsluta prenumerationen"
 
-#: payment/static/js/modules/payment/page.js:126
+#: assets/js/modules/payment/page.ts:129
 msgid "Plan change not possible"
 msgstr "Planändring inte möjlig"
 
-#: payment/static/js/modules/payment/page.js:128
+#: assets/js/modules/payment/page.ts:131
 msgid ""
 "Unfortunately it is not possible to switch plans during the trial period."
 msgstr "Tyvärr är det inte möjligt att byta plan under provperioden."
 
-#: payment/static/js/modules/payment/page.js:136
+#: assets/js/modules/payment/page.ts:139
 msgid "Switch subscription"
 msgstr "Byt abonnemang"
 
-#: payment/static/js/modules/payment/page.js:138
+#: assets/js/modules/payment/page.ts:141
 msgid "Do you really want to switch your subscription type?"
 msgstr "Vill du verkligen byta typ av prenumeration?"
 
-#: payment/static/js/modules/payment/page.js:142
+#: assets/js/modules/payment/page.ts:145
 msgid "Yes"
 msgstr "Ja"
 
-#: payment/static/js/modules/payment/prelogin.js:8
-#: payment/static/js/modules/payment/pricing.js:9
+#: assets/js/modules/payment/prelogin.ts:8
+#: assets/js/modules/payment/pricing.ts:10
+#: assets/js/modules/payment/pricing.ts:16
 msgid "Pricing"
 msgstr "Prissättning"
 
-#: payment/static/js/modules/payment/templates.js:10
-msgid "Pricing Guide"
-msgstr "Prisguide"
-
-#: payment/static/js/modules/payment/templates.js:12
-msgid "You can write 2 documents on the Free Plan without any trial period."
-msgstr "Du kan skriva 2 dokument på gratisplanen utan någon provperiod."
-
-#: payment/static/js/modules/payment/templates.js:14
-msgid "If you want to write more documents, you can upgrade your plan below."
-msgstr "Om du vill skriva fler dokument kan du uppgradera din plan nedan."
-
-#: payment/static/js/modules/payment/templates.js:18
-msgid "Basic"
-msgstr "Grundläggande"
-
-#: payment/static/js/modules/payment/templates.js:19
-msgid "Free Plan"
-msgstr "Gratis plan"
-
-#: payment/static/js/modules/payment/templates.js:21
-msgid "2 free documents"
-msgstr "2 gratis dokument"
-
-#: payment/static/js/modules/payment/templates.js:22
-#: payment/static/js/modules/payment/templates.js:45
-msgid "Unlimited collaborators"
-msgstr "Obegränsat antal medarbetare"
-
-#: payment/static/js/modules/payment/templates.js:23
-#: payment/static/js/modules/payment/templates.js:46
-msgid "Unlimited bibliography items"
-msgstr "Obegränsat antal bibliografiobjekt"
-
-#: payment/static/js/modules/payment/templates.js:24
-#: payment/static/js/modules/payment/templates.js:47
-msgid "Unlimited exports"
-msgstr "Obegränsad export"
-
-#: payment/static/js/modules/payment/templates.js:30
-#: payment/static/js/modules/payment/templates.js:34
+#: assets/js/modules/payment/templates.ts:27
 msgid "Default"
 msgstr "Standard"
 
-#: payment/static/js/modules/payment/templates.js:33
-msgid "Downgrade on "
-msgstr "Nedgradera på "
-
-#: payment/static/js/modules/payment/templates.js:35
-msgid "Current"
-msgstr "Nuvarande"
-
-#: payment/static/js/modules/payment/templates.js:41
-msgid "Premium"
-msgstr "Premie"
-
-#: payment/static/js/modules/payment/templates.js:42
-msgid "Paid Plan"
-msgstr "Betald plan"
-
-#: payment/static/js/modules/payment/templates.js:44
-msgid "Unlimited documents"
-msgstr "Obegränsat antal dokument"
-
-#: payment/static/js/modules/payment/templates.js:50
-msgid "Monthly payments"
-msgstr "Månatliga betalningar"
-
-#: payment/static/js/modules/payment/templates.js:58
-#: payment/static/js/modules/payment/templates.js:78
-#: payment/static/js/modules/payment/templates.js:98
+#: assets/js/modules/payment/templates.ts:30
 msgid "Resubscribe"
 msgstr "Prenumerera igen"
 
-#: payment/static/js/modules/payment/templates.js:59
-#: payment/static/js/modules/payment/templates.js:79
-#: payment/static/js/modules/payment/templates.js:99
+#: assets/js/modules/payment/templates.ts:30
 msgid "Modify"
 msgstr "Ändra"
 
-#: payment/static/js/modules/payment/templates.js:61
-#: payment/static/js/modules/payment/templates.js:81
-#: payment/static/js/modules/payment/templates.js:101
+#: assets/js/modules/payment/templates.ts:32
 msgid "Sign up"
 msgstr "Anmäl dig"
 
-#: payment/static/js/modules/payment/templates.js:62
-#: payment/static/js/modules/payment/templates.js:82
-#: payment/static/js/modules/payment/templates.js:102
+#: assets/js/modules/payment/templates.ts:32
 msgid "Switch"
 msgstr "Växla"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "Trial"
 msgstr "Rättegång"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "days"
 msgstr "dagar"
 
-#: payment/static/js/modules/payment/templates.js:70
-msgid "Semiannual payments"
-msgstr "Halvårsbetalningar"
+#: assets/js/modules/payment/templates.ts:100
+msgid "Subscribe now"
+msgstr "Prenumerera nu"
 
-#: payment/static/js/modules/payment/templates.js:90
-msgid "Annual payments"
-msgstr "Årliga betalningar"
-
-#: payment/static/js/modules/payment/templates.js:111
+#: assets/js/modules/payment/templates.ts:103
 msgid "Refunds and cancellation"
 msgstr "Återbetalning och avbokning"
 
-#: payment/static/js/modules/payment/templates.js:111
-msgid ""
-"Subscriptions can be cancelled at any time. If a cancellation took place "
-"during the trial period, no charge will be made. Thereafter, subscriptions "
-"are charged in advance and no refunds will be made."
-msgstr ""
-"Prenumerationer kan sägas upp när som helst. Om en avbokning skett under "
-"provperioden kommer ingen avgift att tas ut. Därefter debiteras "
-"prenumerationer i förskott och ingen återbetalning sker."
-
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "See"
 msgstr "Se"
 
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "Terms and Conditions"
 msgstr "Regler och villkor"
 
-#: payment/static/js/modules/payment/templates.js:113
-msgid ""
-"Our order process is conducted by our online reseller Paddle.com. Paddle.com"
-" is the Merchant of Record for all our orders. Paddle provides all customer "
-"service inquiries and handles returns."
-msgstr ""
-"Vår beställningsprocess utförs av vår onlineåterförsäljare Paddle.com. "
-"Paddle.com är rekordhandlaren för alla våra beställningar. Paddle "
-"tillhandahåller alla kundtjänstförfrågningar och hanterar returer."
+#~ msgid "Pricing Guide"
+#~ msgstr "Prisguide"
+
+#~ msgid "You can write 2 documents on the Free Plan without any trial period."
+#~ msgstr "Du kan skriva 2 dokument på gratisplanen utan någon provperiod."
+
+#~ msgid ""
+#~ "If you want to write more documents, you can upgrade your plan below."
+#~ msgstr "Om du vill skriva fler dokument kan du uppgradera din plan nedan."
+
+#~ msgid "Basic"
+#~ msgstr "Grundläggande"
+
+#~ msgid "Free Plan"
+#~ msgstr "Gratis plan"
+
+#~ msgid "2 free documents"
+#~ msgstr "2 gratis dokument"
+
+#~ msgid "Unlimited collaborators"
+#~ msgstr "Obegränsat antal medarbetare"
+
+#~ msgid "Unlimited bibliography items"
+#~ msgstr "Obegränsat antal bibliografiobjekt"
+
+#~ msgid "Unlimited exports"
+#~ msgstr "Obegränsad export"
+
+#~ msgid "Downgrade on "
+#~ msgstr "Nedgradera på "
+
+#~ msgid "Current"
+#~ msgstr "Nuvarande"
+
+#~ msgid "Premium"
+#~ msgstr "Premie"
+
+#~ msgid "Paid Plan"
+#~ msgstr "Betald plan"
+
+#~ msgid "Unlimited documents"
+#~ msgstr "Obegränsat antal dokument"
+
+#~ msgid "Monthly payments"
+#~ msgstr "Månatliga betalningar"
+
+#~ msgid "Semiannual payments"
+#~ msgstr "Halvårsbetalningar"
+
+#~ msgid "Annual payments"
+#~ msgstr "Årliga betalningar"
+
+#~ msgid ""
+#~ "Subscriptions can be cancelled at any time. If a cancellation took place "
+#~ "during the trial period, no charge will be made. Thereafter, "
+#~ "subscriptions are charged in advance and no refunds will be made."
+#~ msgstr ""
+#~ "Prenumerationer kan sägas upp när som helst. Om en avbokning skett under "
+#~ "provperioden kommer ingen avgift att tas ut. Därefter debiteras "
+#~ "prenumerationer i förskott och ingen återbetalning sker."
+
+#~ msgid ""
+#~ "Our order process is conducted by our online reseller Paddle.com. "
+#~ "Paddle.com is the Merchant of Record for all our orders. Paddle provides "
+#~ "all customer service inquiries and handles returns."
+#~ msgstr ""
+#~ "Vår beställningsprocess utförs av vår onlineåterförsäljare Paddle.com. "
+#~ "Paddle.com är rekordhandlaren för alla våra beställningar. Paddle "
+#~ "tillhandahåller alla kundtjänstförfrågningar och hanterar returer."

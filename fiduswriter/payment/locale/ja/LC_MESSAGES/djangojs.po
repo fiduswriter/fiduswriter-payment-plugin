@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 09:51+0000\n"
+"POT-Creation-Date: 2026-12-09 07:49-0600\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,210 +18,189 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: payment/static/js/modules/payment/documents_overview.js:20
+#: assets/js/modules/payment/documents_overview.ts:20
 msgid "Subscription warning"
 msgstr "定期購読の警告"
 
-#: payment/static/js/modules/payment/documents_overview.js:21
+#: assets/js/modules/payment/documents_overview.ts:21
 msgid ""
 "You have run out of free documents. Sign up for a subscription to create "
 "more documents."
-msgstr "無料のドキュメントがなくなりました。さらにドキュメントを作成するには、サブスクリプションにサインアップしてください。"
+msgstr ""
+"無料のドキュメントがなくなりました。さらにドキュメントを作成するには、サブス"
+"クリプションにサインアップしてください。"
 
-#: payment/static/js/modules/payment/documents_overview.js:24
+#: assets/js/modules/payment/documents_overview.ts:24
 msgid "Go to subscription page"
 msgstr "購読ページに移動"
 
-#: payment/static/js/modules/payment/menu.js:9
-#: payment/static/js/modules/payment/page.js:92
+#: assets/js/modules/payment/menu.ts:9 assets/js/modules/payment/page.ts:95
 msgid "Modify subscription"
 msgstr "サブスクリプションを変更する"
 
-#: payment/static/js/modules/payment/menu.js:11
+#: assets/js/modules/payment/menu.ts:11
 msgid "Subscription"
 msgstr "サブスクリプション"
 
-#: payment/static/js/modules/payment/page.js:46
+#: assets/js/modules/payment/page.ts:51
 msgid "Plan overview"
 msgstr "計画概要"
 
-#: payment/static/js/modules/payment/page.js:94
+#: assets/js/modules/payment/page.ts:97
 msgid ""
 "Please choose whether to update payment details or to cancel your "
 "subscription."
-msgstr "支払いの詳細を更新するか、サブスクリプションをキャンセルするかを選択してください。"
+msgstr ""
+"支払いの詳細を更新するか、サブスクリプションをキャンセルするかを選択してくだ"
+"さい。"
 
-#: payment/static/js/modules/payment/page.js:98
+#: assets/js/modules/payment/page.ts:101
 msgid "Update payment details"
 msgstr "支払いの詳細を更新する"
 
-#: payment/static/js/modules/payment/page.js:108
+#: assets/js/modules/payment/page.ts:111
 msgid "Cancel subscription"
 msgstr "サブスクリプションをキャンセルする"
 
-#: payment/static/js/modules/payment/page.js:126
+#: assets/js/modules/payment/page.ts:129
 msgid "Plan change not possible"
 msgstr "プラン変更不可"
 
-#: payment/static/js/modules/payment/page.js:128
+#: assets/js/modules/payment/page.ts:131
 msgid ""
 "Unfortunately it is not possible to switch plans during the trial period."
 msgstr "残念ながら、お試し期間中にプランを変更することはできません。"
 
-#: payment/static/js/modules/payment/page.js:136
+#: assets/js/modules/payment/page.ts:139
 msgid "Switch subscription"
 msgstr "サブスクリプションを切り替える"
 
-#: payment/static/js/modules/payment/page.js:138
+#: assets/js/modules/payment/page.ts:141
 msgid "Do you really want to switch your subscription type?"
 msgstr "本当にサブスクリプションの種類を切り替えますか?"
 
-#: payment/static/js/modules/payment/page.js:142
+#: assets/js/modules/payment/page.ts:145
 msgid "Yes"
 msgstr "はい"
 
-#: payment/static/js/modules/payment/prelogin.js:8
-#: payment/static/js/modules/payment/pricing.js:9
+#: assets/js/modules/payment/prelogin.ts:8
+#: assets/js/modules/payment/pricing.ts:10
+#: assets/js/modules/payment/pricing.ts:16
 msgid "Pricing"
 msgstr "価格設定"
 
-#: payment/static/js/modules/payment/templates.js:10
-msgid "Pricing Guide"
-msgstr "価格ガイド"
-
-#: payment/static/js/modules/payment/templates.js:12
-msgid "You can write 2 documents on the Free Plan without any trial period."
-msgstr "無料プランでは試用期間なしで2件の文書を作成できます。"
-
-#: payment/static/js/modules/payment/templates.js:14
-msgid "If you want to write more documents, you can upgrade your plan below."
-msgstr "さらに多くのドキュメントを作成したい場合は、以下のプランをアップグレードできます。"
-
-#: payment/static/js/modules/payment/templates.js:18
-msgid "Basic"
-msgstr "基本"
-
-#: payment/static/js/modules/payment/templates.js:19
-msgid "Free Plan"
-msgstr "無料プラン"
-
-#: payment/static/js/modules/payment/templates.js:21
-msgid "2 free documents"
-msgstr "無料のドキュメント 2 冊"
-
-#: payment/static/js/modules/payment/templates.js:22
-#: payment/static/js/modules/payment/templates.js:45
-msgid "Unlimited collaborators"
-msgstr "無制限のコラボレーター"
-
-#: payment/static/js/modules/payment/templates.js:23
-#: payment/static/js/modules/payment/templates.js:46
-msgid "Unlimited bibliography items"
-msgstr "無制限の参考文献項目"
-
-#: payment/static/js/modules/payment/templates.js:24
-#: payment/static/js/modules/payment/templates.js:47
-msgid "Unlimited exports"
-msgstr "無制限の輸出"
-
-#: payment/static/js/modules/payment/templates.js:30
-#: payment/static/js/modules/payment/templates.js:34
+#: assets/js/modules/payment/templates.ts:27
 msgid "Default"
 msgstr "デフォルト"
 
-#: payment/static/js/modules/payment/templates.js:33
-msgid "Downgrade on "
-msgstr "ダウングレードオン "
-
-#: payment/static/js/modules/payment/templates.js:35
-msgid "Current"
-msgstr "現在"
-
-#: payment/static/js/modules/payment/templates.js:41
-msgid "Premium"
-msgstr "プレミアム"
-
-#: payment/static/js/modules/payment/templates.js:42
-msgid "Paid Plan"
-msgstr "有料プラン"
-
-#: payment/static/js/modules/payment/templates.js:44
-msgid "Unlimited documents"
-msgstr "無制限のドキュメント"
-
-#: payment/static/js/modules/payment/templates.js:50
-msgid "Monthly payments"
-msgstr "月々のお支払い"
-
-#: payment/static/js/modules/payment/templates.js:58
-#: payment/static/js/modules/payment/templates.js:78
-#: payment/static/js/modules/payment/templates.js:98
+#: assets/js/modules/payment/templates.ts:30
 msgid "Resubscribe"
 msgstr "再購読"
 
-#: payment/static/js/modules/payment/templates.js:59
-#: payment/static/js/modules/payment/templates.js:79
-#: payment/static/js/modules/payment/templates.js:99
+#: assets/js/modules/payment/templates.ts:30
 msgid "Modify"
 msgstr "修正する"
 
-#: payment/static/js/modules/payment/templates.js:61
-#: payment/static/js/modules/payment/templates.js:81
-#: payment/static/js/modules/payment/templates.js:101
+#: assets/js/modules/payment/templates.ts:32
 msgid "Sign up"
 msgstr "サインアップ"
 
-#: payment/static/js/modules/payment/templates.js:62
-#: payment/static/js/modules/payment/templates.js:82
-#: payment/static/js/modules/payment/templates.js:102
+#: assets/js/modules/payment/templates.ts:32
 msgid "Switch"
 msgstr "スイッチ"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "Trial"
 msgstr "トライアル"
 
-#: payment/static/js/modules/payment/templates.js:67
-#: payment/static/js/modules/payment/templates.js:87
-#: payment/static/js/modules/payment/templates.js:107
+#: assets/js/modules/payment/templates.ts:92
 msgid "days"
 msgstr "日"
 
-#: payment/static/js/modules/payment/templates.js:70
-msgid "Semiannual payments"
-msgstr "半年ごとの支払い"
+#: assets/js/modules/payment/templates.ts:100
+msgid "Subscribe now"
+msgstr "今すぐ購読する"
 
-#: payment/static/js/modules/payment/templates.js:90
-msgid "Annual payments"
-msgstr "年間支払い"
-
-#: payment/static/js/modules/payment/templates.js:111
+#: assets/js/modules/payment/templates.ts:103
 msgid "Refunds and cancellation"
 msgstr "返金とキャンセル"
 
-#: payment/static/js/modules/payment/templates.js:111
-msgid ""
-"Subscriptions can be cancelled at any time. If a cancellation took place "
-"during the trial period, no charge will be made. Thereafter, subscriptions "
-"are charged in advance and no refunds will be made."
-msgstr ""
-"サブスクリプションはいつでもキャンセルできます。お試し期間中に解約した場合は料金はかかりません。それ以降、サブスクリプションは前払いされ、返金は行われません。"
-
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "See"
 msgstr "見る"
 
-#: payment/static/js/modules/payment/templates.js:112
+#: assets/js/modules/payment/templates.ts:105
 msgid "Terms and Conditions"
 msgstr "利用規約"
 
-#: payment/static/js/modules/payment/templates.js:113
-msgid ""
-"Our order process is conducted by our online reseller Paddle.com. Paddle.com"
-" is the Merchant of Record for all our orders. Paddle provides all customer "
-"service inquiries and handles returns."
-msgstr ""
-"当社の注文プロセスは、オンライン再販業者 Paddle.com によって行われます。 Paddle.com はすべての注文の販売者です。 Paddle "
-"はすべてのカスタマー サービスに関する問い合わせを提供し、返品にも対応します。"
+#~ msgid "Pricing Guide"
+#~ msgstr "価格ガイド"
+
+#~ msgid "You can write 2 documents on the Free Plan without any trial period."
+#~ msgstr "無料プランでは試用期間なしで2件の文書を作成できます。"
+
+#~ msgid ""
+#~ "If you want to write more documents, you can upgrade your plan below."
+#~ msgstr ""
+#~ "さらに多くのドキュメントを作成したい場合は、以下のプランをアップグレードで"
+#~ "きます。"
+
+#~ msgid "Basic"
+#~ msgstr "基本"
+
+#~ msgid "Free Plan"
+#~ msgstr "無料プラン"
+
+#~ msgid "2 free documents"
+#~ msgstr "無料のドキュメント 2 冊"
+
+#~ msgid "Unlimited collaborators"
+#~ msgstr "無制限のコラボレーター"
+
+#~ msgid "Unlimited bibliography items"
+#~ msgstr "無制限の参考文献項目"
+
+#~ msgid "Unlimited exports"
+#~ msgstr "無制限の輸出"
+
+#~ msgid "Downgrade on "
+#~ msgstr "ダウングレードオン "
+
+#~ msgid "Current"
+#~ msgstr "現在"
+
+#~ msgid "Premium"
+#~ msgstr "プレミアム"
+
+#~ msgid "Paid Plan"
+#~ msgstr "有料プラン"
+
+#~ msgid "Unlimited documents"
+#~ msgstr "無制限のドキュメント"
+
+#~ msgid "Monthly payments"
+#~ msgstr "月々のお支払い"
+
+#~ msgid "Semiannual payments"
+#~ msgstr "半年ごとの支払い"
+
+#~ msgid "Annual payments"
+#~ msgstr "年間支払い"
+
+#~ msgid ""
+#~ "Subscriptions can be cancelled at any time. If a cancellation took place "
+#~ "during the trial period, no charge will be made. Thereafter, "
+#~ "subscriptions are charged in advance and no refunds will be made."
+#~ msgstr ""
+#~ "サブスクリプションはいつでもキャンセルできます。お試し期間中に解約した場合"
+#~ "は料金はかかりません。それ以降、サブスクリプションは前払いされ、返金は行わ"
+#~ "れません。"
+
+#~ msgid ""
+#~ "Our order process is conducted by our online reseller Paddle.com. "
+#~ "Paddle.com is the Merchant of Record for all our orders. Paddle provides "
+#~ "all customer service inquiries and handles returns."
+#~ msgstr ""
+#~ "当社の注文プロセスは、オンライン再販業者 Paddle.com によって行われます。 "
+#~ "Paddle.com はすべての注文の販売者です。 Paddle はすべてのカスタマー サービ"
+#~ "スに関する問い合わせを提供し、返品にも対応します。"
