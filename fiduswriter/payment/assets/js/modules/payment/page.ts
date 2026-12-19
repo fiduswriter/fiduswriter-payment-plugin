@@ -49,7 +49,7 @@ export class PaymentPage {
         })
         document.body = dom
         setDocTitle(gettext("Plan overview"), this.app)
-        const feedbackTab = new FeedbackTab()
+        const feedbackTab = new FeedbackTab(this.app)
         feedbackTab.init()
         this.bind()
     }
