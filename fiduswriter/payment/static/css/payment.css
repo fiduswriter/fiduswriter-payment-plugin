@@ -49,10 +49,26 @@ body.payment {
     padding: 27px;
     vertical-align: top;
     border-radius: 16px;
+    /* One clearly delimited box per plan. */
+    border: 1px solid var(--fw-border);
 }
 
 .pricing-guide .price-box.upgrade {
     background-color: var(--fw-surface-2);
+    border-color: var(--fw-brand);
+}
+
+/* The passive marker on the plan the user is already on. */
+.pricing-guide .price-box .price-current {
+    display: inline-block;
+    margin: 3px;
+    padding: var(--fw-space-2) var(--fw-space-4);
+    border-radius: var(--fw-radius-pill);
+    background-color: var(--fw-surface-2);
+    color: var(--fw-text-secondary);
+    font-size: var(--fw-font-size-sm);
+    font-weight: var(--fw-font-weight-semibold);
+    text-transform: uppercase;
 }
 
 .pricing-guide .price-box h2 {

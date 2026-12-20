@@ -43,13 +43,15 @@ export const advertisementTemplate = ({
     paddleInfo,
     subscribed,
     subscription_end,
-    infoOnly = false
+    infoOnly = false,
+    authenticated = false
 }: {
     config: PricingConfig
     paddleInfo?: Record<string, PaddlePlanInfo>
     subscribed?: string | false
     subscription_end?: string
     infoOnly?: boolean
+    authenticated?: boolean
 }): string => {
     const state: SubscriptionState = {subscribed, subscription_end}
     const plans = config.plans
@@ -64,7 +66,11 @@ export const advertisementTemplate = ({
     <div class="price-boxes">
         ${plans
             .map(plan => {
-                const isCurrent = subscribed === plan.id
+                // A logged-in user without a subscription is on the free
+                // plan; that card shows "current plan" instead of a button.
+                const isCurrent =
+                    subscribed === plan.id ||
+                    (plan.id === "free" && !subscribed && authenticated)
                 const label = buttonLabel(plan, state, infoOnly)
                 const paddlePlan = paddleInfo?.[plan.id]
                 const price = plan.price_label || paddlePlan?.price || ""
@@ -85,10 +91,14 @@ export const advertisementTemplate = ({
                         .join("")}
                 </ul>
                 <div class="price-offer">
-                    <button class="subscription ${escapeText(plan.id)}${isCurrent ? " current" : ""}"${infoOnly ? " disabled" : ""}>
-                        ${infoOnly ? "" : escapeText(label)}
-                        ${price ? escapeText(price) : ""}
-                    </button>
+                    ${
+                        isCurrent
+                            ? `<div class="price-current">${gettext("Current plan")}</div>`
+                            : `<button class="subscription ${escapeText(plan.id)}"${infoOnly ? " disabled" : ""}>
+                                ${infoOnly ? "" : escapeText(label)}
+                                ${price ? escapeText(price) : ""}
+                            </button>`
+                    }
                     ${trial ? `<div>${gettext("Trial")}: ${trial} ${gettext("days")}</div>` : ""}
                 </div>
             </div>`

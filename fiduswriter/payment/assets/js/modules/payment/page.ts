@@ -42,6 +42,7 @@ export class PaymentPage {
             contents: advertisementTemplate({
                 config: pricingConfig,
                 paddleInfo: this.app.paddleInfo,
+                authenticated: Boolean(this.user),
                 ...(this.app.subscription || {})
             }),
             user: this.user,
