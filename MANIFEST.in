@@ -2,6 +2,8 @@ include LICENSE
 include README.md
 include requirements.txt
 recursive-include fiduswriter/payment/static *
+recursive-include fiduswriter/payment/assets *
+include fiduswriter/payment/package.json5
 recursive-include fiduswriter/payment/locale *
 prune ci
 prune fiduswriter/venv

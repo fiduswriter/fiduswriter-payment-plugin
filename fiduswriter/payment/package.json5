@@ -1,0 +1,5 @@
+{
+    dependencies: {
+        "@fiduswriter/frontend": "^0.1.101"
+    }
+}
