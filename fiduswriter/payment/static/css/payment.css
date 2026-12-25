@@ -49,6 +49,7 @@ body.payment {
     padding: 27px;
     vertical-align: top;
     border-radius: 16px;
+
     /* One clearly delimited box per plan. */
     border: 1px solid var(--fw-border);
 }
