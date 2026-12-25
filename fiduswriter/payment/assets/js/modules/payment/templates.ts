@@ -77,7 +77,7 @@ export const advertisementTemplate = ({
                 const trial = paddlePlan?.trial
                 return `<div class="price-box${plan.highlight ? " upgrade" : ""}${
                     isCurrent ? " current" : ""
-                }">
+                }" data-plan-id="${escapeText(plan.id)}">
                 ${plan.badge ? `<div class="price-badge">${escapeText(plan.badge)}</div>` : ""}
                 <h3>${escapeText(plan.tier)}</h3>
                 <h2>${escapeText(plan.name)}</h2>

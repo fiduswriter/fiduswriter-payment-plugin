@@ -240,55 +240,78 @@ class PaymentDummyTest(SeleniumHelper, ChannelsLiveServerTestCase):
         self.driver.get(urljoin(self.base_url, "/payment/"))
         time.sleep(2)
 
-        # The monthly button should show "Modify" instead of "Sign up"
-        monthly_btn = self.driver.find_element(
-            By.CSS_SELECTOR, ".subscription.monthly"
+        # The current monthly plan shows a "Current plan" marker instead of
+        # a subscription button; other plans offer a switch button.
+        WebDriverWait(self.driver, self.wait_time).until(
+            EC.presence_of_element_located(
+                (
+                    By.CSS_SELECTOR,
+                    '.price-box.current[data-plan-id="monthly"] .price-current',
+                )
+            )
         )
-        self.assertIn("MODIFY", monthly_btn.text)
 
-        # Test switching subscription plan
-        annual_btn = self.driver.find_element(
-            By.CSS_SELECTOR, ".subscription.annual"
+        # Switch subscription to annual via its plan button
+        self.shared_state["last_request_body"] = None
+        annual_btn = WebDriverWait(self.driver, self.wait_time).until(
+            EC.element_to_be_clickable(
+                (By.CSS_SELECTOR, "button.subscription.annual")
+            )
         )
         annual_btn.click()
-        time.sleep(1)
 
         # Dialog should ask to switch
-        dialog_title = self.driver.find_element(
-            By.CSS_SELECTOR, ".fw-dialog-title"
-        ).text
+        dialog_title = (
+            WebDriverWait(self.driver, self.wait_time)
+            .until(
+                EC.visibility_of_element_located(
+                    (By.CSS_SELECTOR, ".fw-dialog-title")
+                )
+            )
+            .text
+        )
         self.assertEqual(dialog_title, "Switch subscription")
-
-        # Click "Yes"
-        self.driver.find_element(
-            By.XPATH, '//*[normalize-space()="Yes"]'
-        ).click()
-        time.sleep(2)
+        self.click_dialog_button("Yes")
 
         # Verify the mock server received the update request
-        last_body = self.shared_state.get("last_request_body")
+        deadline = time.time() + max(self.wait_time, 20)
+        last_body = None
+        while time.time() < deadline:
+            last_body = self.shared_state.get("last_request_body")
+            if last_body and "plan_id=33333" in last_body:
+                break
+            time.sleep(0.2)
         self.assertIsNotNone(last_body)
         self.assertIn("plan_id=33333", last_body)
 
-        # Simulate Paddle updating the subscription via webhook
+        # Simulate Paddle updating the subscription via webhook (before the
+        # page's delayed 5 s subscription-info refresh runs).
         customer = models.Customer.objects.filter(user=self.user).first()
         customer.subscription_type = "annual"
         customer.subscription_plan_id = "33333"
         customer.save()
 
-        # Wait for the page to re-render with the updated subscription
-        WebDriverWait(self.driver, self.wait_time).until(
-            EC.text_to_be_present_in_element(
-                (By.CSS_SELECTOR, ".subscription.annual"), "MODIFY"
+        # Wait for the page to re-render with annual as the current plan
+        # (marked with .price-current) and monthly offering a switch button.
+        WebDriverWait(self.driver, max(self.wait_time, 25)).until(
+            EC.presence_of_element_located(
+                (
+                    By.CSS_SELECTOR,
+                    '.price-box.current[data-plan-id="annual"] .price-current',
+                )
             )
         )
-
-        monthly_btn = self.driver.find_element(
-            By.CSS_SELECTOR, ".subscription.monthly"
+        monthly_btn = WebDriverWait(self.driver, self.wait_time).until(
+            EC.presence_of_element_located(
+                (By.CSS_SELECTOR, "button.subscription.monthly")
+            )
         )
-        annual_btn = self.driver.find_element(
-            By.CSS_SELECTOR, ".subscription.annual"
+        self.assertIn("switch", monthly_btn.text.lower())
+        self.assertEqual(
+            len(
+                self.driver.find_elements(
+                    By.CSS_SELECTOR, "button.subscription.annual"
+                )
+            ),
+            0,
         )
-        self.assertIn("SWITCH", monthly_btn.text)
-        self.assertIn("MODIFY", annual_btn.text)
-        self.assertIn("current", annual_btn.get_attribute("class"))
